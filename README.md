@@ -2,7 +2,7 @@
 
 An n8n workflow that reads incoming emails from property seekers, answers them automatically with an AI agent, and records qualified leads in a Google Sheets CRM.
 
-![n8n workflow](images/workflow.png)
+![n8n workflow](Workflow_n8n - Hastag com IA.png)
 
 ## What it does
 
